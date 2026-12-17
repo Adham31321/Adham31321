@@ -1,0 +1,83 @@
+body{
+margin-left:10%;
+margin-right:10%;
+background-color:grey;
+}
+.cabecera{
+display:flex;
+background-color:steelblue;
+margin-top:50px;
+align-items:center;
+border-radius: 20px;
+padding:20px;
+gap:20px;
+}
+  
+
+
+
+
+
+main{
+background-color:#aaabbb;
+ border-radius: 20px;
+display:grid;
+grid-template-columns:3fr 1fr;
+height:auto;
+gap:20px;
+align-items: start;
+
+}
+.titulo{
+color:blue;
+}
+.texto{
+display:flex;
+gap:10px;
+font-size: 2rem; 
+}
+p{
+width:50%;
+border: 5px solid green;
+border-radius:10px;
+padding:10px;
+text-align:justify;
+align-items:center;
+}
+
+.izquierda{
+border:red 5px solid;
+border-radius: 20px;
+padding:20px;
+}
+
+img{
+height:auto;
+width:40%;
+border-radius: 15px;
+}
+nav{
+display:flex;
+gap:10px;
+
+}
+
+.derecha{
+word-spacing:9999px;
+display:inline-block;
+border:orange 5px solid;
+border-radius: 20px;
+padding:20px;
+position: sticky;
+top: 20px;
+}
+
+
+
+
+
+
+
+
+
+
